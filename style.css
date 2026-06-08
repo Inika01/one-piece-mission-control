@@ -1,0 +1,35 @@
+body {
+    background-color: #0d1117;
+    color: #f8d210;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #ffcc00;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    background-color: #ffcc00;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: orange;
+}
+
+#briefing {
+    margin-top: 20px;
+    padding: 15px;
+    border: 2px solid #ffcc00;
+}
